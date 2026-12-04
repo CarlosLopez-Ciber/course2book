@@ -1,3 +1,5 @@
+![course2book: convierte cursos técnicos en video en libros para Obsidian](assets/banner.jpg)
+
 # course2book: convierte cursos técnicos en video en libros para Obsidian
 
 [![CI](https://github.com/CarlosLopez-Ciber/course2book/actions/workflows/ci.yml/badge.svg)](https://github.com/CarlosLopez-Ciber/course2book/actions/workflows/ci.yml)
